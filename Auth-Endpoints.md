@@ -4,8 +4,6 @@ There is only 2 auth endpoints. Register and login.
 
 ## Login
 
-#### Request
-
 <table>
   <tr>
     <th>Endpoint</th>
@@ -14,8 +12,31 @@ There is only 2 auth endpoints. Register and login.
   </tr>
   <tr>
     <td>/auth/Login</td>
-    <td>POST</td>
+    <td><b>POST</b></td>
     <td>Login with email and password</td>
+  </tr>
+</table>
+
+#### Request
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Type</th>
+    <th>Required</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>email</td>
+    <td>String</td>
+    <td>True</td>
+    <td>User account email</td>
+  </tr>
+  <tr>
+    <td>password</td>
+    <td>String</td>
+    <td>True</td>
+    <td>User account password</td>
   </tr>
 </table>
 
@@ -53,8 +74,6 @@ There is only 2 auth endpoints. Register and login.
 
 ## Register
 
-#### Request
-
 <table>
   <tr>
     <th>Endpoint</th>
@@ -63,8 +82,31 @@ There is only 2 auth endpoints. Register and login.
   </tr>
   <tr>
     <td>/auth/login</td>
-    <td>POST</td>
+    <td><b>POST</b></td>
     <td>Register with email and password</td>
+  </tr>
+</table>
+
+#### Request
+
+<table>
+  <tr>
+    <th>Name</th>
+    <th>Type</th>
+    <th>Required</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>email</td>
+    <td>String</td>
+    <td>Required</td>
+    <td>User account email</td>
+  </tr>
+  <tr>
+    <td>password</td>
+    <td>String</td>
+    <td>Required</td>
+    <td>User account password</td>
   </tr>
 </table>
 
