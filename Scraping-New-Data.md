@@ -12,7 +12,7 @@ Table `Movies` does not need to be edited only `MovieData` table
 
 Take a look at a movie page from imdb and find any information you would like to add extra.
 
-Add any new columns inside `/migrations/20190531004842-create-movie-data.js` and `/models/moviedata.js`
+Add any new columns inside `/models/moviedata.js`
 
 After adding new columns you need to scrape the data from each movie.
 
@@ -38,14 +38,7 @@ Navigate to `/routes/movie/add/index.js`
 
 ## UPDATE TABLE
 
-To update `MovieData` table you will need to execute
+To update `MovieData` table you will need to change `forceUpdate` inside `/index.js` to `true`.
 
-```sql
-DELETE FROM `SequelizeMeta` WHERE name = '20190531004842-create-movie-data.js'
-```
+This will Sync all defined models to the DB.
 
-Then
-
-```
-sequelize db:migrate
-```
